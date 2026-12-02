@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СпортАфиша — Найди свой ритм города</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">СпортАфиша</div>
+        <nav class="nav-links">
+            <a href="#">Афиша</a>
+            <a href="#">Карта</a>
+            <a href="#">События</a>
+        </nav>
+        <a href="#" class="btn-login">Регистрация</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Найди свой <span>ритм</span> города</h1>
+            <p>Открытые тренировки, забеги и игры рядом с домом. Попробуй новое без абонементов и обязательств.</p>
+
+            <div class="filters">
+                <button class="filter-btn active">Все направления</button>
+                <button class="filter-btn">Йога</button>
+                <button class="filter-btn">Бег</button>
+                <button class="filter-btn">Игры</button>
+                <button class="btn-search">Найти</button>
+            </div>
+            <div style="font-size: 0.9rem; color: #888; margin-top: 15px;">
+                1200+ событий в базе
+            </div>
+        </div>
+        <div class="hero-image">
+            Карта города (заглушка)
+        </div>
+    </section>
+
+    <section>
+        <h2 class="section-title">Выбирай, что по душе</h2>
+        <div class="cards-grid" id="events-container"></div>
+    </section>
+
+    <section class="cta">
+        <h2>Это проще, чем кажется</h2>
+        <p>Собери друзей. Выбери активность. Начни сегодня.</p>
+        <button class="btn-cta">Найти событие</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
