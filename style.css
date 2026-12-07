@@ -14,8 +14,11 @@
     font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 }
 
+
 body {
-    background-color: var(--bg-milk);
+    background-color: #f4f6f5;
+    background-image: radial-gradient(#15705b22 1px, transparent 1px);
+    background-size: 24px 24px;
     color: var(--text-graphite);
     line-height: 1.6;
 }
