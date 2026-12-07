@@ -623,4 +623,79 @@ footer p {
     min-height: 100px;
     resize: vertical;
 }
+/* Лента дней в афише */
+.date-chips {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 40px;
+    padding: 0 20px;
+}
+
+.date-chip {
+    background: #fff;
+    border: 1.5px solid #e0e5e4;
+    border-radius: 14px;
+    padding: 8px 14px;
+    min-width: 52px;
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.2;
+    transition: all 0.2s;
+}
+
+.date-chip span { font-size: 0.75rem; color: #888; text-transform: uppercase; }
+.date-chip b { font-size: 1.05rem; color: var(--text-graphite); }
+
+.date-chip:hover { border-color: var(--primary-blue); }
+
+.date-chip.active {
+    background: var(--primary-blue);
+    border-color: var(--primary-blue);
+}
+
+.date-chip.active span { color: rgba(255,255,255,0.8); }
+.date-chip.active b { color: #fff; }
+
+/* Бейдж даты на карточке */
+.card-header {
+    position: relative;
+}
+
+.card-date {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(255, 255, 255, 0.9);
+    color: var(--text-graphite);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+    text-shadow: none;
+}
+
+/* Прошедшие события */
+.past-title {
+    margin-top: 20px;
+}
+
+.card.past {
+    opacity: 0.75;
+    filter: grayscale(0.7);
+}
+
+.card.past .card-date {
+    background: var(--text-graphite);
+    color: #fff;
+}
+
+.card.past .btn-card {
+    background: #c9cfce;
+    cursor: default;
+}
 
