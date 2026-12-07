@@ -84,3 +84,22 @@ if (eventForm) {
         alert('Спасибо! Событие отправлено — скоро появится в афише.');
     });
 }
+// Фильтр афиши по дням
+const dateChips = document.querySelectorAll('.date-chip');
+const afishaCards = document.querySelectorAll('.cards-grid .card:not(.past)');
+
+dateChips.forEach(chip => {
+    chip.addEventListener('click', () => {
+        dateChips.forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+
+        const day = chip.dataset.day;
+        afishaCards.forEach(card => {
+            if (day === 'all' || card.dataset.day === day) {
+                card.style.display = 'flex';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    });
+});
