@@ -80,15 +80,8 @@ header {
     width: 400px;
     height: 300px;
     border-radius: 20px;
-    overflow: hidden;           /* обрезает картинку по радиусу */
+    overflow: hidden;
     box-shadow: 0 10px 30px rgba(255, 107, 107, 0.4);
-}
-
-.hero-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;          /* заполняет блок без искажения пропорций */
-    display: block;
 }
 .hero-content h1 {
     font-size: 3.5rem;
@@ -162,13 +155,6 @@ header {
     margin-bottom: 40px;
     color: var(--text-graphite);
 }
-.card-header {
-    background-size: cover;
-    background-position: center;
-    color: #fff;
-    text-shadow: 0 1px 3px rgba(0,0,0,0.6);
-}
-
 .card-yoga    .card-header { background-image: url('images/Йога.jpg'); }
 .card-running .card-header { background-image: url('images/Бег.jpg'); }
 .card-games   .card-header { background-image: url('images/Стритбол.jpg'); }
@@ -198,11 +184,14 @@ header {
 
 .card-header {
     height: 120px;
-    background-color: var(--lavender);
+    background-size: cover;
+    background-position: center;
+    background-color: var(--lavender); /* видна, пока картинка не загрузилась */
+    color: #fff;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.6);
     display: flex;
     align-items: flex-end;
     padding: 10px;
-    color: #444;
 }
 
 .card-body {
