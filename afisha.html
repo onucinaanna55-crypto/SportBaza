@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpg" href="images/Лого.jpg">
     <title>Афиша — СпортАфиша</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -26,20 +27,35 @@
 <h1 class="page-title">Афиша недели</h1>
 <p class="page-sub">Все открытые тренировки Йошкар-Олы в одном месте.</p>
 
+<div class="date-chips">
+    <button class="date-chip active" data-day="all">Все</button>
+    <button class="date-chip" data-day="7"><span>Пн</span><b>7</b></button>
+    <button class="date-chip" data-day="8"><span>Вт</span><b>8</b></button>
+    <button class="date-chip" data-day="9"><span>Ср</span><b>9</b></button>
+    <button class="date-chip" data-day="10"><span>Чт</span><b>10</b></button>
+    <button class="date-chip" data-day="11"><span>Пт</span><b>11</b></button>
+    <button class="date-chip" data-day="12"><span>Сб</span><b>12</b></button>
+    <button class="date-chip" data-day="13"><span>Вс</span><b>13</b></button>
+</div>
+
 <div class="cards-grid">
-    <div class="card">
-        <div class="card-header card-yoga">Йога</div>
+
+    <!--Карточка 1-->
+    <div class="card" data-day="7">
+        <div class="card-header card-yoga">Йога <span class="card-date">7 дек</span></div>
         <div class="card-body">
             <h3 class="card-title">Йога на рассвете</h3>
-            <div class="card-location">📍 Набережная Брюге</div>
+            <div class="card-location">📍 Набережная Брюгге</div>
             <div class="card-footer">
                 <span class="price">Бесплатно</span>
                 <button class="btn-card">Записаться</button>
             </div>
         </div>
     </div>
-    <div class="card">
-        <div class="card-header card-running">Бег</div>
+
+    <!--Карточка 2-->
+    <div class="card" data-day="9">
+        <div class="card-header card-running">Бег <span class="card-date">9 дек</span></div>
         <div class="card-body">
             <h3 class="card-title">Городской забег 5К</h3>
             <div class="card-location">📍 Парк Победы</div>
@@ -49,8 +65,10 @@
             </div>
         </div>
     </div>
-    <div class="card">
-        <div class="card-header card-games">Игры</div>
+
+    <!--Карточка 3-->
+    <div class="card" data-day="12">
+        <div class="card-header card-games">Игры <span class="card-date">12 дек</span></div>
         <div class="card-body">
             <h3 class="card-title">Стритбол у Арены</h3>
             <div class="card-location">📍 Ледовый дворец</div>
@@ -60,8 +78,10 @@
             </div>
         </div>
     </div>
-    <div class="card">
-        <div class="card-header card-extreme">Экстрим</div>
+
+    <!--Карточка 4-->
+    <div class="card" data-day="13">
+        <div class="card-header card-extreme">Экстрим <span class="card-date">13 дек</span></div>
         <div class="card-body">
             <h3 class="card-title">Скейт-джем в парке</h3>
             <div class="card-location">📍 Центральный парк</div>
@@ -71,6 +91,48 @@
             </div>
         </div>
     </div>
+
+</div>
+
+<h2 class="section-title past-title">А как было раньше</h2>
+<div class="cards-grid">
+
+    <div class="card past">
+        <div class="card-header card-yoga">Йога <span class="card-date">29 ноя</span></div>
+        <div class="card-body">
+            <h3 class="card-title">Йога на рассвете</h3>
+            <div class="card-location">📍 Набережная Брюгге</div>
+            <div class="card-footer">
+                <span class="price">14 участников</span>
+                <button class="btn-card" disabled>Завершено</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card past">
+        <div class="card-header card-running">Бег <span class="card-date">5 дек</span></div>
+        <div class="card-body">
+            <h3 class="card-title">Осенний кросс в парке</h3>
+            <div class="card-location">📍 Парк Победы</div>
+            <div class="card-footer">
+                <span class="price">32 участника</span>
+                <button class="btn-card" disabled>Завершено</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="card past">
+        <div class="card-header card-games">Игры <span class="card-date">6 дек</span></div>
+        <div class="card-body">
+            <h3 class="card-title">Волейбол во дворе</h3>
+            <div class="card-location">📍 Широнайский бор</div>
+            <div class="card-footer">
+                <span class="price">18 участников</span>
+                <button class="btn-card" disabled>Завершено</button>
+            </div>
+        </div>
+    </div>
+
 </div>
 
 <footer>
