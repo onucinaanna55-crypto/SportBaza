@@ -75,6 +75,8 @@ header {
     padding: 80px 40px;
     max-width: 1200px;
     margin: 0 auto;
+    background: linear-gradient(135deg, #e8f5f1 0%, #f9f9f9 60%, #fdeaea 100%);
+    border-radius: 30px;
 }
 .hero-image {
     width: 380px;
