@@ -75,7 +75,20 @@ header {
     max-width: 1200px;
     margin: 0 auto;
 }
+.hero-image {
+    width: 400px;
+    height: 300px;
+    border-radius: 20px;
+    overflow: hidden;           /* обрезает картинку по радиусу */
+    box-shadow: 0 10px 30px rgba(255, 107, 107, 0.4);
+}
 
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;          /* заполняет блок без искажения пропорций */
+    display: block;
+}
 .hero-content h1 {
     font-size: 3.5rem;
     line-height: 1.1;
