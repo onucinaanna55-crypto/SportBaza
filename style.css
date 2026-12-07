@@ -161,7 +161,17 @@ header {
     margin-bottom: 40px;
     color: var(--text-graphite);
 }
+.card-header {
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+}
 
+.card-yoga    .card-header { background-image: url('images/Йога.jpg'); }
+.card-running .card-header { background-image: url('images/Бег.jpg'); }
+.card-games   .card-header { background-image: url('images/Стритбол.jpg'); }
+.card-extreme .card-header { background-image: url('images/Скейт.jpg'); }
 .cards-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
