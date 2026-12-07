@@ -250,6 +250,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 10px;              /* ← добавь эту строку */
     margin-top: auto;
     padding-top: 15px;
     border-top: 1px solid #eee;
@@ -268,6 +269,8 @@ header {
     border-radius: 8px;
     cursor: pointer;
     font-size: 0.85rem;
+    white-space: nowrap;    /* текст кнопки всегда в одну строку */
+    flex-shrink: 0;         /* кнопка не сжимается */
 }
 
 .btn-card:hover {
