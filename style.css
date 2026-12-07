@@ -77,11 +77,18 @@ header {
     margin: 0 auto;
 }
 .hero-image {
-    width: 400px;
-    height: 300px;
+    width: 380px;
+    height: 460px;
     border-radius: 20px;
     overflow: hidden;
     box-shadow: 0 10px 30px rgba(255, 107, 107, 0.4);
+}
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;  /* показываем верхнюю часть кадра */
+    display: block;
 }
 .hero-content h1 {
     font-size: 3.5rem;
@@ -135,18 +142,6 @@ header {
     margin-left: 10px;
 }
 
-.hero-image {
-    width: 400px;
-    height: 300px;
-    background-color: var(--accent-coral);
-    border-radius: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    font-weight: bold;
-    box-shadow: 0 10px 30px rgba(255, 107, 107, 0.4);
-}
 
 /* Cards Section */
 .section-title {
