@@ -150,5 +150,22 @@
     </div>
     <span class="copyright">© 2026 СпортАфиша. Сделано с любовью к движению.</span>
 </footer>
+<!-- Модальное окно регистрации -->
+<div class="modal-overlay" id="regModal">
+    <div class="modal">
+        <button class="modal-close" id="modalClose">✕</button>
+        <h2>Регистрация</h2>
+        <p class="modal-sub">Полминуты — и ты в игре.</p>
+        <form id="regForm">
+            <input type="text" id="regName" placeholder="Имя" required>
+            <input type="email" id="regEmail" placeholder="Email" required>
+            <input type="password" id="regPass" placeholder="Пароль (минимум 6 символов)" required minlength="6">
+            <button type="submit" class="btn-modal">Создать аккаунт</button>
+        </form>
+        <p class="modal-note">Уже с нами? <a href="#" id="loginLink">Войти</a></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
