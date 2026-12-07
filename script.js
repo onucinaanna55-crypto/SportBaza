@@ -65,3 +65,22 @@ filterBtns.forEach(btn => {
         });
     });
 });
+
+// Форма «Создать событие»
+const eventForm = document.getElementById('eventForm');
+if (eventForm) {
+    eventForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const events = JSON.parse(localStorage.getItem('sportafisha_events') || '[]');
+        events.push({
+            title: document.getElementById('evTitle').value.trim(),
+            type: document.getElementById('evType').value,
+            place: document.getElementById('evPlace').value.trim(),
+            date: document.getElementById('evDate').value,
+            desc: document.getElementById('evDesc').value.trim()
+        });
+        localStorage.setItem('sportafisha_events', JSON.stringify(events));
+        eventForm.reset();
+        alert('Спасибо! Событие отправлено — скоро появится в афише.');
+    });
+}
