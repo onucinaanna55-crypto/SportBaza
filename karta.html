@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpg" href="images/Лого.jpg">
     <title>Карта — СпортАфиша</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -24,12 +25,86 @@
 </header>
 
 <h1 class="page-title">Спорт на карте города</h1>
-<p class="page-sub">Площадки, парки и места тренировок Йошкар-Олы.</p>
+<p class="page-sub">Погода, площадки и места тренировок Йошкар-Олы.</p>
 
-<iframe class="map-frame"
-    src="https://yandex.ru/map-widget/v1/?ll=47.894%2C56.628&z=12"
-    title="Карта Йошкар-Олы">
-</iframe>
+<div class="map-layout">
+
+    <!-- Левая колонка: погода + список площадок -->
+    <aside class="map-sidebar">
+
+        <div class="weather-card">
+            <h3>Погода в Йошкар-Оле</h3>
+            <img src="https://ru.wttr.in/Йошкар-Ола.png" alt="Погода в Йошкар-Оле" class="weather-img">
+            <p class="weather-note">Прогноз обновляется автоматически. Планируй тренировку по окну погоды 🙂</p>
+            <a class="weather-link" href="https://yandex.ru/pogoda/103" target="_blank">Подробный прогноз →</a>
+        </div>
+
+        <div class="venue-box">
+            <h3>Все площадки города</h3>
+
+            <div class="map-filters">
+                <button class="filter-btn active" data-type="all">Все</button>
+                <button class="filter-btn" data-type="Бег">Бег</button>
+                <button class="filter-btn" data-type="Йога">Йога</button>
+                <button class="filter-btn" data-type="Игры">Игры</button>
+                <button class="filter-btn" data-type="Экстрим">Экстрим</button>
+            </div>
+
+            <ul class="venue-list">
+                <li class="venue" data-type="Бег">
+                    <span class="venue-name">Парк Победы</span>
+                    <span class="venue-tag">Бег</span>
+                    <a class="venue-link" href="https://yandex.ru/maps/?text=Йошкар-Ола,парк Победы" target="_blank">Маршрут</a>
+                </li>
+                <li class="venue" data-type="Бег">
+                    <span class="venue-name">Стадион «Дружба»</span>
+                    <span class="venue-tag">Бег</span>
+                    <a class="venue-link" href="https://yandex.ru/maps/?text=Йошкар-Ола,стадион Дружба" target="_blank">Маршрут</a>
+                </li>
+                <li class="venue" data-type="Йога">
+                    <span class="venue-name">Набережная Брюгге</span>
+                    <span class="venue-tag">Йога</span>
+                    <a class="venue-link" href="https://yandex.ru/maps/?text=Йошкар-Ола,набережная Брюгге" target="_blank">Маршрут</a>
+                </li>
+                <li class="venue" data-type="Йога">
+                    <span class="venue-name">Сквер 30-летия ВЛКСМ</span>
+                    <span class="venue-tag">Йога</span>
+                    <a class="venue-link" href="https://yandex.ru/maps/?text=Йошкар-Ола,сквер 30-летия ВЛКСМ" target="_blank">Маршрут</a>
+                </li>
+                <li class="venue" data-type="Игры">
+                    <span class="venue-name">Ледовый дворец</span>
+                    <span class="venue-tag">Игры</span>
+                    <a class="venue-link" href="https://yandex.ru/maps/?text=Йошкар-Ола,Ледовый дворец" target="_blank">Маршрут</a>
+                </li>
+                <li class="venue" data-type="Игры">
+                    <span class="venue-name">Спортплощадка в Парке Победы</span>
+                    <span class="venue-tag">Игры</span>
+                    <a class="venue-link" href="https://yandex.ru/maps/?text=Йошкар-Ола,парк Победы" target="_blank">Маршрут</a>
+                </li>
+                <li class="venue" data-type="Экстрим">
+                    <span class="venue-name">Центральный парк</span>
+                    <span class="venue-tag">Экстрим</span>
+                    <a class="venue-link" href="https://yandex.ru/maps/?text=Йошкар-Ола,Центральный парк культуры и отдыха" target="_blank">Маршрут</a>
+                </li>
+                <li class="venue" data-type="Экстрим">
+                    <span class="venue-name">Широнайский бор</span>
+                    <span class="venue-tag">Экстрим</span>
+                    <a class="venue-link" href="https://yandex.ru/maps/?text=Йошкар-Ола,Широнайский лес" target="_blank">Маршрут</a>
+                </li>
+            </ul>
+        </div>
+
+    </aside>
+
+    <!-- Правая колонка: карта -->
+    <div class="map-wrap">
+        <iframe class="map-frame-tall"
+            src="https://yandex.ru/map-widget/v1/?ll=47.894%2C56.628&z=12"
+            title="Карта Йошкар-Олы">
+        </iframe>
+    </div>
+
+</div>
 
 <footer>
     <div class="footer-logo">СпортАфиша</div>
@@ -43,6 +118,23 @@
     <span class="copyright">© 2026 СпортАфиша. Сделано с любовью к движению.</span>
 </footer>
 
-<script src="script.js"></script>
+<script>
+// Фильтр списка площадок
+const venueBtns = document.querySelectorAll('.map-filters .filter-btn');
+const venues = document.querySelectorAll('.venue');
+
+venueBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+        venueBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const type = btn.dataset.type;
+        venues.forEach(item => {
+            item.style.display = (type === 'all' || item.dataset.type === type) ? 'flex' : 'none';
+        });
+    });
+});
+</script>
+
 </body>
 </html>
