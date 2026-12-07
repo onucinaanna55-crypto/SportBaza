@@ -176,7 +176,50 @@ header {
     margin-left: 10px;
 }
 
+/* Footer */
+footer {
+    background: var(--text-graphite);
+    color: #fff;
+    text-align: center;
+    padding: 50px 20px 30px;
+    margin-top: 0;
+}
 
+.footer-logo {
+    font-size: 1.3rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-flex;
+    align-items: flex-end;
+}
+
+footer p {
+    opacity: 0.8;
+    margin: 12px 0 25px;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    opacity: 0.85;
+    transition: opacity 0.3s;
+}
+
+.footer-links a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.copyright {
+    display: block;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    font-size: 0.85rem;
+    opacity: 0.6;
+}
 /* Cards Section */
 .section-title {
     text-align: center;
