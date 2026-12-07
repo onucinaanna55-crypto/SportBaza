@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карта — СпортАфиша</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo-link">
+        <div class="logo">
+            <img src="Лого.jpg" alt="Логотип" class="logo-icon">
+            СпортАфиша
+        </div>
+    </a>
+    <nav class="nav-links">
+        <a href="afisha.html">Афиша</a>
+        <a href="karta.html" class="active">Карта</a>
+        <a href="sobytiya.html">События</a>
+    </nav>
+    <a href="#" class="btn-login">Регистрация</a>
+</header>
+
+<h1 class="page-title">Спорт на карте города</h1>
+<p class="page-sub">Площадки, парки и места тренировок Йошкар-Олы.</p>
+
+<iframe class="map-frame"
+    src="https://yandex.ru/map-widget/v1/?ll=47.894%2C56.628&z=12"
+    title="Карта Йошкар-Олы">
+</iframe>
+
+<footer>
+    <div class="footer-logo">СпортАфиша</div>
+    <p>Открытый спорт в Йошкар-Оле. Тренируйся рядом с домом.</p>
+    <div class="footer-links">
+        <a href="#">О проекте</a>
+        <a href="#">Контакты</a>
+        <a href="#">ВКонтакте</a>
+        <a href="#">Telegram</a>
+    </div>
+    <span class="copyright">© 2026 СпортАфиша. Сделано с любовью к движению.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
