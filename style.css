@@ -31,15 +31,16 @@ header {
     top: 0;
     z-index: 100;
 }
-
 .logo {
-    font-weight: 800;
-    color: var(--primary-blue);
-    font-size: 1.5rem;
-    text-transform: uppercase;
-    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
 }
 
+.logo-icon {
+    height: 32px;
+    width: auto;
+}
 .nav-links a {
     text-decoration: none;
     color: var(--text-graphite);
